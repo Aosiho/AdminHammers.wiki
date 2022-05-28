@@ -5,7 +5,9 @@ So in here you can change the item for the ban hammer.
 
 ```config.yml
 # You can change the item value
-# The default is DIAMOND_AXE
+# The default is: diamond_axe
 
-ItemName: DIAMOND_AXE
+ItemName: diamond_axe
+
+# PS The custom model only works on diamond_axe
 ```
